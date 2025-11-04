@@ -1,0 +1,316 @@
+:root {
+    --dark-color:#19283f;
+    --green-color:#33d1cc;
+    --red-color:#ff3150;
+    --yellow-color:#ffc501;
+    --section-color:#eff7fa;
+}
+body {
+    font-family:"Roboto", sans-serif ;
+}
+a {
+    text-decoration: none;
+}
+
+.main-title::after{
+    content: "";
+    width: 150px;
+    height: 2px;
+    background-color: var(--green-color);
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+
+}
+/* start navbar */
+
+.navbar {
+    background-color: var(--dark-color);
+}
+
+.navbar .navbar-nav .nav-item .nav-link{
+    transition: 0.6s;
+    color: white;
+}
+
+.navbar .navbar-toggler  {
+    border-color: white;
+    color: white;
+    font-size: 27px;
+}
+
+.navbar .navbar-toggler:focus{
+    box-shadow: none;
+}
+
+.navbar .navbar-toggler[aria-expanded="true"]{
+    border-color: var(--green-color);
+}
+
+.navbar .navbar-nav .nav-item .active,
+.navbar .navbar-nav .nav-item .nav-link:focus, 
+.navbar .navbar-nav .nav-item .nav-link:hover {
+    color: var(--green-color);
+}
+
+.navbar .search  {
+    border-left: 1px solid var(--green-color);
+}
+
+.navbar .search svg {
+    color: var(--green-color);
+}
+
+.navbar .button {
+    display: block;
+    width: fit-content;
+    border: 2px solid var(--red-color) ;
+    color: var(--yellow-color);
+    padding: 10px 25px;
+    border-radius: 25px;
+    transition: 0.5s;
+}
+
+.navbar .button:hover {
+    background-color: var(--red-color);
+    color: var(--yellow-color);
+}
+/* end navbar */
+/* start landing */
+.landing {
+    background-color: var(--dark-color);
+    min-height: calc(100vh - 73.56px);
+}
+
+.landing a {
+    display: inline-block;
+    width: fit-content;
+    border: 2px solid var(--red-color) ;
+    color: var(--yellow-color);
+    padding: 15px 20px;
+    font-weight: bolder;
+    border-radius: 22px;
+    transition: 0.5s;
+}
+
+.landing a:hover {
+    background-color: var(--red-color);
+    color: var(--yellow-color);
+}
+/* end landing */
+/* start services  */
+.services .icon-holder {
+    height: 200px;
+}
+
+.services .icon-holder svg {
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.services .icon-holder .number {
+    font-size: 13rem;
+    color: var(--section-color);
+}
+
+.services .icon-holder .icon {
+    color: var(--green-color);
+}
+
+.services h4 {
+    color: var(--yellow-color);
+    font-size: 2rem;
+}
+/* end services */
+/* start Portfolio */
+.portfolio {
+    background-color: var(--section-color);
+}
+
+.portfolio .nav .nav-item .active {
+    background-color: var(--red-color);
+    color: var(--yellow-color);
+}
+
+.portfolio .nav .nav-item .nav-link:not(.active) {
+    color: black;
+}
+
+.portfolio .nav .nav-item .nav-link:not(.active):hover {
+    color: var(--red-color);
+}
+
+.portfolio .box {
+    padding: 5px;
+    overflow: hidden;
+    position: relative;
+}
+
+.portfolio .box::before {
+    content: attr(data-work);
+    position: absolute;
+    background-color: #33d1cc91;
+    width: calc(100% - 10px);
+    height: calc(100% - 10px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: white;
+    transform: translateY(calc(100% + 5px));
+    transition: 0.7s;
+}
+
+.portfolio .box:hover::before {
+    transform: translateY(0)
+}
+
+.portfolio .button a {
+    display: inline-block;
+    width: fit-content;
+    border: 2px solid var(--red-color) ;
+    color: var(--yellow-color);
+    background-color: var(--red-color);
+    padding: 15px 20px;
+    margin: 30px auto 40px;
+    font-weight: bolder;
+    border-radius: 22px;
+    cursor: pointer
+}
+
+/* end Portfolio */
+/* start about  */
+.about .description {
+    max-width: 500px;
+}
+
+.about .button a {
+    display: inline-block;
+    width: fit-content;
+    border: 2px solid var(--red-color);
+    color: var(--yellow-color);
+    background-color: var(--red-color);
+    padding: 12px 20px;
+    margin: 10px auto 25px;
+    font-weight: bolder;
+    border-radius: 50px;
+    cursor: pointer;
+}
+/* end about */
+/* start team  */
+.team {
+    background-color: var(--section-color);
+}
+
+.team .row .box h4 {
+    background-color: var(--green-color);
+}
+/* end team */
+/* start projects */
+.projects {
+    background-color: var(--dark-color);
+}
+
+.projects .button a {
+    display: block;
+    width: fit-content;
+    border: 2px solid var(--red-color);
+    color: var(--yellow-color);
+    margin: 30px auto 40px;
+    padding: 15px 20px;
+    border-radius: 15px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    transition: 0.4s;
+}
+
+.projects .button a:hover {
+    background-color: var(--red-color);
+}
+/* end projects */
+/* start blog */
+.blog .button a {
+    display: block;
+    width: fit-content;
+    border: 2px solid var(--red-color);
+    color: var(--yellow-color);
+    background-color: var(--red-color);
+    margin: 50px auto 49px;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: capitalize;
+}
+
+/* end blog */
+/* start subscribe */
+.subscribe {
+    background-color: var(--yellow-color);
+}
+
+.subscribe input[type="text"]{
+    border: none;
+    border-bottom: 1px solid white;
+}
+
+.subscribe input[type="text"]:focus {
+    outline: none;
+}
+
+.subscribe::placeholder {
+    color: white;
+}
+
+.subscribe input[type="submit"] {
+    background-color: var(--dark-color);
+    color: var(--yellow-color);
+}
+/* end subscribe */
+/* start footer */
+.footer {
+    background-color: var(--dark-color);
+}
+.footer .copyright > span {
+    color: var(--green-color);
+}
+.footer .copyright div span {
+    color: var(--yellow-color);
+}
+.footer .contact .button {
+    display: block;
+    /* width: fit-content; */
+    border: 2px solid var(--red-color);
+    color: var(--yellow-color);
+    text-align: center;
+    /* background-color: var(--red-color); */
+    margin: 50px auto 49px;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: capitalize;
+    transition: 0.4s;
+}
+.footer .contact .button:hover {
+    background-color: var(--red-color);
+}
+.footer .contact ul svg {
+    width: 20px;
+    height: 20px;
+}
+.footer .facebook {
+    background-color: #1877f2;
+}
+.footer .twitter {
+    background-color: #1da1f2;
+}
+.footer .linkedin {
+    background-color: #0077b5;
+}
+.footer .youtube {
+    background-color: #ff0000;
+}
+/* end footer */
